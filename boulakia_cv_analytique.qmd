@@ -22,36 +22,35 @@ lang: fr
 
 ## Doctorat de sociologie `#h(1fr)`{=typst} 2021-2026
 
-Titre : _Soin des bêtes et souci de soi. De la fragilisation des exploitations laitières aux expériences familiales de la faillite, de la fatigue et de l’opiniâtreté (Ouest de la France, premier quart du XXI^e^ siècle)_\
+_Soin des bêtes et souci de soi. De la fragilisation des exploitations laitières aux expériences familiales de la faillite, de la fatigue et de l’opiniâtreté (Ouest de la France, premier quart du XXI^e^ siècle)_\
 Direction : Florence Weber\
 École Normale Supérieure, Centre Maurice Halbwachs (UMR 8097)\
 
 ## Stage `#h(1fr)`{=typst} 2020-2021\
 
+Tester la rénovation de la nomenclature des catégories socio-professionnelles\
 Supervision : Thomas Amossé et Olivier Chardon\
-INSEE -- Division Emploi\
-Objet : Tester la rénovation de la nomenclature des catégories socio-professionnelles
+INSEE -- Division Emploi, Montrouge\
 
 ## Master 2 de sciences sociales `#h(1fr)`{=typst} 2019-2020\
 
+*À quoi tient la conformité ? Enquête sur les contrôles agricoles*\
 Pratiques de l'Interdisciplinarité (PDI)\
 ENS / EHESS\
-Titre du mémoire : *À quoi tient la conformité ? Enquête sur les contrôles agricoles*
 
 ## Master 1 de sciences sociales `#h(1fr)`{=typst} 2018-2019\
+*Les Éleveurs et l'espoir. Endettement et accompagnement au changement de pratiques par Solidarité Paysans Sarthe et le Civam AD 72*\
 Pratiques de l'Interdisciplinarité (PDI)\
 ENS / EHESS\
-Titre du mémoire : *Les Éleveurs et l'espoir. Endettement et accompagnement au changement de pratiques par Solidarité Paysans Sarthe et le Civam AD 72*
 
 ## Licence 3 de sciences sociales `#h(1fr)`{=typst} 2017-2018\
 ENS / Université Paris Dauphine
 
 ## Élève normalien `#h(1fr)`{=typst} 2017-2021
-École Normale Supérieure
+École Normale Supérieure, Paris
 
 ## Classe préparatoire B/L `#h(1fr)`{=typst} 2015-2017
-Lettres et Sciences sociales (B/L)\
-`#fa-icon("location-dot")`{=typst} Lycée Montaigne, Bordeaux
+Lycée Montaigne, Bordeaux
 
 # Compétences
 
